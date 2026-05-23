@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS app_db;
+
+USE app_db;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(30) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+);
